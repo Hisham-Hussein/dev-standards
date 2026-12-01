@@ -1,0 +1,18 @@
+{
+  "name": "dev-standards",
+  "description": "Pinned copies of third-party engineering skills used across Hisham's projects: security, observability, performance, launch, React, TanStack Query, shadcn and Postgres.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Hisham"
+  },
+  "keywords": [
+    "skills",
+    "security",
+    "observability",
+    "performance",
+    "react",
+    "tanstack-query",
+    "shadcn",
+    "postgres"
+  ]
+}
